@@ -1,5 +1,7 @@
-Welcome to the pype32 wiki!
+**Welcome to the pype32 wiki!**
+--
 
-changelog:
+**Changelog**:
+----------
 
-31/08/2014: added isNXEnabled(), isASLREnabled() and isSAFESEHEnabled() functions. Parsing IMAGE_LOAD_CONFIG_DIRECTORY.
+_31/08/2014_: added isNXEnabled(), isASLREnabled() and isSAFESEHEnabled() functions. Parsing IMAGE_LOAD_CONFIG_DIRECTORY.
