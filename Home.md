@@ -4,4 +4,4 @@
 **Changelog**:
 ----------
 
-_31/08/2014_: added isNXEnabled(), isASLREnabled() and isSAFESEHEnabled() functions. Parsing IMAGE_LOAD_CONFIG_DIRECTORY.
+31/08/2014: added isNXEnabled(), isASLREnabled() and isSAFESEHEnabled() functions. Parsing IMAGE_LOAD_CONFIG_DIRECTORY.
