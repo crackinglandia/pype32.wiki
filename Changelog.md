@@ -1,7 +1,7 @@
 **Changelog**:
 ----------
 
- * 24/07/2015: Merged PR https://github.com/crackinglandia/pype32/pull/12 Added better error handling for PE directory parsing in order to fix the issue #11 https://github.com/crackinglandia/pype32/issues/11
+ * 24/07/2015: Merged PR by @snemes https://github.com/crackinglandia/pype32/pull/12 Added better error handling for PE directory parsing in order to fix the issue #11 https://github.com/crackinglandia/pype32/issues/11
  * 21/06/2015: Merged PR https://github.com/crackinglandia/pype32/pull/10 Small fixes related to .NET resource handling by @snemes.
 
  * 15/06/2015: Added CFG (Control Flow Guard) flag parsing. Commit: https://github.com/crackinglandia/pype32/commit/43d0c1acdff93a33207fc91b2af16c3aabac94a8
